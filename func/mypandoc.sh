@@ -2,6 +2,7 @@ mypandoc() {
   local input="$1"
   local output="${2:-${input%.md}.pdf}"
   pandoc "$input" -d "$HOME/Documents/templates/md/style.yaml" -o "$output"
+  open $output
 }
 
 # mypandoc() {
